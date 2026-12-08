@@ -2,9 +2,9 @@
 
 # 👋 Muhammad Hassan
 
-### Senior Frontend & Mobile Engineer — React | React Native | Next.js
+### I build and ship AI-powered products end to end — React Native | Next.js | MCP
 
-*Building modern, scalable applications that bridge complex technology with user-friendly experiences*
+*Mobile, web and AI-agent systems, shipped from idea to production.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanprodeveloper-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassanprodeveloper)
 [![Portfolio](https://img.shields.io/badge/Portfolio-hassanprodeveloper.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hassanprodeveloper.com)
@@ -16,15 +16,9 @@
 
 ## About Me
 
-Senior Frontend & Mobile Engineer with 5+ years of experience leading
-teams and delivering end to end web and mobile products. I manage the full
-lifecycle from client requirements to clean architecture, reusable
-components, performance optimization, and stable production releases.
-I reduced build time by 30% and cut redundant code by 40% through
-structured refactoring and smarter workflows, while keeping code quality
-non negotiable. I learn fast and use AI daily for analysis, debugging support,
-refactor planning, and documentation to ship faster without sacrificing
-maintainability.
+I build products and get them in front of real users: mobile, web and AI-agent systems, shipped end to end. 6+ years building production apps, with apps live on the App Store and Play Store. I take MVP builds from idea to release, harden AI-built products (billing, credits, security), build MCP servers and agent integrations, and AI image/video generation pipelines. I reduced build time by 30% and cut redundant code by 40% through structured refactoring.
+
+**Open to:** MVP builds, production hardening for AI-built products, MCP servers and agent integrations. Contact below.
 
 **Philosophy:** Clean code, thoughtful design, and continuous learning drive everything I do.
 
@@ -43,11 +37,18 @@ timeline
               : Cross-platform mobile applications
     2024-2026 : Senior React & React Native Developer @ CodeELS
               : Scalable web & mobile apps (Remote - UAE)
-    2026-Present : Senior Mobile Engineer @ AmentoTech
-                 : Enterprise-grade React Native apps (Lahore - On-site)
+    2026 : Senior Mobile Engineer @ AmentoTech
+         : Enterprise-grade React Native apps (Lahore - On-site)
+    2026-Present : Creator & Maintainer @ Kine (open source)
+                 : AI film studio, Creative Flows MCP server (contract)
 ```
 
-### Current Role: Senior Mobile Engineer @ AmentoTech (Jun 2026 - Present)
+### Now: Creator & Maintainer @ Kine, open source (Nov 2026 - Present)
+- Open-source desktop AI film studio (macOS and Windows): script to scenes to clips with human-in-the-loop approval
+- Bring your own Claude account and image/video providers, so no paid servers are needed; MIT licensed
+- Site: kine-studio.vercel.app
+
+### Previous Role: Senior Mobile Engineer @ AmentoTech (Jun 2026 - Oct 2026)
 - Lead end-to-end development of enterprise-grade mobile applications with React Native & Expo
 - Architect scalable, offline-capable solutions using TypeScript, Zustand, and React Query
 - Integrate real-time features including WebSockets and push notifications
